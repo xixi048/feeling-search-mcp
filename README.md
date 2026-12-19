@@ -1,4 +1,6 @@
 # feeling-search-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xixi048-feeling-search-mcp-1ca4fc3d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xixi048-feeling-search-mcp-1ca4fc3d)
+
 
 > MCP server for [feeling-search](https://xiximm.cloud) — turn one colloquial sentence into the
 > visual style that matches it best, plus the feeling words that led there. Every style carries
